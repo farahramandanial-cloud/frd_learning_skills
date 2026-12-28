@@ -35,19 +35,20 @@ agent.
 
 [`preferences.md`](preferences.md) records Farah's learning workspace rules:
 keep each tutoring topic in its own dedicated chat, and save that topic's skill
-map and resume state under `docs/topics/`.
+map and resume state in its own folder under `docs/topics/`.
 
 ## Topic progress
 
-Active topic progress lives in [`docs/topics/`](docs/topics/):
+Each topic has its own folder under [`docs/topics/`](docs/topics/). The skill
+map, notes, and resume state live in `progress.md`:
 
-- [`docs/topics/data-analysis-app-rollout.md`](docs/topics/data-analysis-app-rollout.md)
+- [`docs/topics/data-analysis-app-rollout/progress.md`](docs/topics/data-analysis-app-rollout/progress.md)
   — Data analysis for app rollout impact
-- [`docs/topics/harness-engineering-for-ai.md`](docs/topics/harness-engineering-for-ai.md)
+- [`docs/topics/harness-engineering-for-ai/progress.md`](docs/topics/harness-engineering-for-ai/progress.md)
   — Harness engineering for AI
 
-Each topic file holds the current skill map, notes, and a portable resume block
-that can be pasted into a new chat with the `socratic-tutor` skill.
+Each `progress.md` holds the current skill map, notes, and a portable resume
+block that can be pasted into a new chat with the `socratic-tutor` skill.
 
 ## How to use
 
