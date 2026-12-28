@@ -36,7 +36,7 @@ Levels: 0 unaware, 1 heard of it, 2 can follow along, 3 can do with help, 4 can 
 - **Covered so far (Observability & failure modes):** Raised to 4/5. She reads a run note and names the failure. Without a note, she cannot tell which failure happened. A new test does not explain a finished run. She writes a full run note on her own: paper state, check result when a check ran, whether the app asked, whether she confirmed, and the task status. The note records what that run did.
 - **Tutor preference:** Short replies. If questions circle, explain the point and re-test. Before each question, give the big picture, say whether it is a continuation or a new case, and say how detailed the answer should be.
 - **Covered so far (Control loops & orchestration):** At 1/5 from the diagnostic. Starting the teaching loop.
-- **Current open question:** New case. Write the full ordered steps. Paper no longer shows "buy stamps". That task is still open on the list. She said: confirm completed → mark completed and close; confirm still open → keep open and count days open.
+- **Current open question:** New case. Write the full ordered steps, including why the app asks and both answers. Paper no longer shows "call the dentist". That task is still open. She said the app asked because the paper no longer has the task, and the rule is to get her confirmation.
 
 ## Portable resume block
 
@@ -177,5 +177,14 @@ Notes:
 - She asked whether the run notes are the same as the logs. Answered: yes, the run note is the saved log of that run.
 - For the Dana control-loop case, she named: capture the paper, see the task is on the list, compare to yesterday, check Outlook for a Dana roster email in the past 2 days, ask the user, register the answer. She branched on whether an email was sent. She did not say what happens to the task after the answer. Level stays 1/5.
 - After the answer, she said: if she confirms completed, mark completed and close; if she confirms still open, keep open and count days since first entry. Level stays 1/5 until a full loop on a new case.
-- Next prompt waiting on user: New case. Write the full ordered steps. Paper no longer shows "buy stamps". That task is still open on the list.
+- For the buy-stamps loop, she wrote: capture paper, see buy stamps gone from the paper, ask if completed, user confirms completed, mark completed and remove. She covered only the completed path. Level stays 1/5.
+- She added: if the user did not confirm, the task remains open. She did not say what happens if she says the task is still open. Level stays 1/5.
+- For the dentist loop, she wrote on the first try: capture paper, compare to existing, task already open, ask for confirmation, confirm completed → remove and mark completed, no confirm → remain open and show days. Level stays 1/5 until a second independent full loop.
+- For the price-list loop, she wrote: capture paper, compare, task already open, Teams check for Dana and price list, no Teams data, ask, confirm completed → remove, no confirm → remain open and show days. She did not say the paper no longer shows the task. Level stays 1/5.
+- She asked what "the paper show" means. Clarified: today's handwritten or captured task list. She said the app asked because it already ran the Teams check. Level stays 1/5.
+- She asked to run the next questions based on the updated skill. Canonical skill is `docs/socratic-tutor/SKILL.md`. The skills mirror was synced to it.
+- She asked to attach this chat to `farahramandanial-cloud/frd_learning_skills`, and whether each topic should have its own folder. The repo is now registered at `/agent/repos/frd_learning_skills`.
+- She asked to create topic folders. Progress now lives in `docs/topics/<topic>/progress.md`.
+- She said the app asked because the paper no longer has "send the price list to Dana", and the rule is to send her a confirmation. Level stays 1/5 until a second independent full loop that includes the paper trigger.
+- Next prompt waiting on user: New case. Write the full ordered steps, including why the app asks and both answers. Paper no longer shows "call the dentist". That task is still open.
 ```
